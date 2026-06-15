@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TADEÁŠ VÁVRA — KLAUZURY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lenis@1.1.2/dist/lenis.min.js"></script>
+</head>
+<body>
+
+  <div id="loader">
+    <img src="../index.html/loading.png" alt="">
+  </div>
+
+  <main id="scroll-container">
+
+    <header class="sticky-banner">
+      <img src="../index.html/heaaad.png" alt="TADEÁŠ VÁVRA — KLAUZURY">
+    </header>
+
+    <section class="section" id="cassette-viewport">
+      <div class="flip-shell" id="cassette-shell">
+        <div class="container-3d" id="cassette-flip">
+          <div class="face face--front">
+            <img src="../index.html/caaaasetet 1.png" alt="Strana B">
+          </div>
+          <div class="face face--back">
+            <img src="../index.html/casssetetetet 2.png" alt="Strana A">
+          </div>
+        </div>
+      </div>
+      <button class="play-btn" id="play-btn">Play Music</button>
+      <audio id="audio" src="../index.html/audio.wav" preload="none"></audio>
+    </section>
+
+    <section class="section" id="jcard-viewport">
+      <div class="flip-shell" id="jcard-shell">
+        <div class="container-3d" id="jcard-flip">
+          <div class="face face--front">
+            <img src="../index.html/book 11.png" alt="J-karta — přední strana">
+          </div>
+          <div class="face face--back">
+            <img src="../index.html/boook22.png" alt="J-karta — zadní strana">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="details-viewport">
+      <div class="explikace-text">
+        <img src="../index.html/explikace.png" alt="Explikace">
+      </div>
+      <footer class="footer-graphic">
+        <img src="../index.html/Untitled-1A.png" alt="Kazeta">
+      </footer>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
